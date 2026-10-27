@@ -1,0 +1,31 @@
+RDGS — notice and terms
+=======================
+
+This repository contains build tooling and application sources used to assemble
+a personal Android build of Game Dev Story when combined with assets you supply.
+
+Intellectual property
+---------------------
+
+Game Dev Story, Ikarsoft, Kairosoft, and related names, code, art, audio, and
+data are property of their respective rights holders. This project does not
+claim ownership of that material and does not redistribute game assets.
+
+Bring your own assets
+---------------------
+
+You must supply a legally obtained game package (for example an Android APK)
+and export assets locally with the tools in this repository. Do not commit or
+publish proprietary binaries, asset archives, or rebuilt APKs that embed them.
+
+No warranty
+-----------
+
+THE SOFTWARE AND DOCUMENTATION IN THIS REPOSITORY ARE PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF THIS MATERIAL.
+
+If you are a rights holder and believe this repository should be changed or
+removed, please open an issue or contact the maintainers.

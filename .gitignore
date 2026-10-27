@@ -1,0 +1,54 @@
+# Android / Gradle
+/.gradle/
+/build/
+/app/build/
+/local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Vendor package (place locally — do not commit)
+/vendor/*.apk
+/vendor/*.APK
+/vendor/*.exe
+/vendor/*.EXE
+
+# Exported assets (run tools/export_apk_resources.py locally)
+/app/src/main/assets/*
+!/app/src/main/assets/.gitkeep
+
+# Binary res from export (keep XML: values/, layout/)
+/app/src/main/res/drawable*/
+/app/src/main/res/raw/
+/app/src/main/res/*.png
+
+# Export staging / local tool output
+/tools/.export-cache/
+/tools/last-export.json
+/tools/screenshots/
+/tools/extracted-assets/
+/tools/emulator-saves/
+/tools/*.log
+/tools/*.txt
+/tools/*.json
+!/tools/**/.gitkeep
+
+# Python
+**/__pycache__/
+*.db
+*.db-*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.bak
+*~
+*.orig
+*.swp
+/.claude/
+/.cursor/

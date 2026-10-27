@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="icon" id="0x7f020000" />
+    <public type="drawable" name="icon_sb" id="0x7f020001" />
+    <public type="layout" name="main" id="0x7f030000" />
+    <public type="raw" name="fire" id="0x7f040000" />
+    <public type="raw" name="gamedex" id="0x7f040001" />
+    <public type="raw" name="happy" id="0x7f040002" />
+    <public type="raw" name="hardwear" id="0x7f040003" />
+    <public type="raw" name="kikaku" id="0x7f040004" />
+    <public type="raw" name="kyouiku_bara1" id="0x7f040005" />
+    <public type="raw" name="kyouiku_bara2" id="0x7f040006" />
+    <public type="raw" name="kyouiku_bara3" id="0x7f040007" />
+    <public type="raw" name="level1" id="0x7f040008" />
+    <public type="raw" name="level2" id="0x7f040009" />
+    <public type="raw" name="level3" id="0x7f04000a" />
+    <public type="raw" name="sad" id="0x7f04000b" />
+    <public type="raw" name="snd" id="0x7f04000c" />
+    <public type="raw" name="title" id="0x7f04000d" />
+    <public type="raw" name="z_se00" id="0x7f04000e" />
+    <public type="raw" name="z_se03" id="0x7f04000f" />
+    <public type="raw" name="z_se04" id="0x7f040010" />
+    <public type="raw" name="z_se05" id="0x7f040011" />
+    <public type="raw" name="z_se06" id="0x7f040012" />
+    <public type="string" name="app_name" id="0x7f050000" />
+</resources>
